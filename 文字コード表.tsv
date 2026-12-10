@@ -1,0 +1,120 @@
+﻿コード	種別	翻字・機能	IPA
+U+E000	letter	a	a
+U+E001	letter	i	i
+U+E002	letter	u	u
+U+E003	letter	e	e
+U+E004	letter	o	o
+U+E005	letter	è	ɛ
+U+E006	letter	ò	ɔ
+U+E007	letter	ü	y
+U+E008	letter	ö	ø
+U+E009	letter	p	p
+U+E00A	letter	b	b
+U+E00B	letter	t	t
+U+E00C	letter	d	d
+U+E00D	letter	k	k
+U+E00E	letter	g	ɡ
+U+E00F	letter	m	m
+U+E010	letter	n	n
+U+E011	letter	ny	ɲ
+U+E012	letter	ng	ŋ
+U+E013	letter	f	f
+U+E014	letter	v	v
+U+E015	letter	s	s
+U+E016	letter	z	z
+U+E017	letter	sh	ʃ
+U+E018	letter	zh	ʒ
+U+E019	letter	hy	ç
+U+E01A	letter	gy	ʝ
+U+E01B	letter	kh	x
+U+E01C	letter	gh	ɣ
+U+E01D	letter	h	h
+U+E01E	letter	hh	ɦ
+U+E01F	letter	ts	ts
+U+E020	letter	dz	dz
+U+E021	letter	ch	tʃ
+U+E022	letter	j	dʒ
+U+E023	letter	r	ɾ
+U+E024	letter	rr	r
+U+E025	letter	l	l
+U+E026	letter	rh	ʀ
+U+E027	letter	y	j
+U+E028	letter	w	w
+U+E029	letter	’	ʔ
+U+E02A	letter	qh	ʢ≈
+U+E030	digit	0	
+U+E031	digit	1	
+U+E032	digit	2	
+U+E033	digit	3	
+U+E034	digit	4	
+U+E035	digit	5	
+U+E036	digit	6	
+U+E037	digit	7	
+U+E038	digit	8	
+U+E039	digit	9	
+U+E03A	digit	A	
+U+E03B	digit	B	
+U+E03C	digit	C	
+U+E03D	digit	D	
+U+E03E	digit	E	
+U+E03F	digit	F	
+U+E040	mark	period	
+U+E041	mark	comma	
+U+E042	mark	question	
+U+E043	mark	exclamation	
+U+E044	mark	open quote	
+U+E045	mark	close quote	
+U+E046	mark	proper name	
+U+E047	mark	name join	
+U+E048	mark	compound	
+U+E049	mark	hiatus	
+U+E04A	mark	accent	
+U+E04B	mark	long	
+U+E04C	mark	overlong	
+U+E04D	mark	diphthong	
+U+E04E	mark	decimal	
+U+E04F	mark	grouping	
+U+E050	mark	minus	
+U+E051	mark	exponent	
+U+E052	mark	base 16	
+U+E053	mark	fraction	
+U+E054	mark	plus	
+U+E055	mark	multiply	
+U+E056	mark	divide	
+U+E057	mark	equals	
+U+E058	mark	less	
+U+E059	mark	greater	
+U+E05A	mark	open bracket	
+U+E05B	mark	close bracket	
+U+E080	long	ā	aː
+U+E081	long	â	aːː
+U+E082	long	ī	iː
+U+E083	long	î	iːː
+U+E084	long	ū	uː
+U+E085	long	û	uːː
+U+E086	long	ē	eː
+U+E087	long	ê	eːː
+U+E088	long	ō	oː
+U+E089	long	ô	oːː
+U+E08A	long	è̄	ɛː
+U+E08B	long	è̂	ɛːː
+U+E08C	long	ò̄	ɔː
+U+E08D	long	ò̂	ɔːː
+U+E08E	long	ǖ	yː
+U+E08F	long	ü̂	yːː
+U+E090	long	ȫ	øː
+U+E091	long	ö̂	øːː
+U+E0A0	diphthong	ai	ai̯
+U+E0A1	diphthong	ei	ei̯
+U+E0A2	diphthong	èi	ɛi̯
+U+E0A3	diphthong	oi	oi̯
+U+E0A4	diphthong	òi	ɔi̯
+U+E0A5	diphthong	ui	ui̯
+U+E0A6	diphthong	au	au̯
+U+E0A7	diphthong	eu	eu̯
+U+E0A8	diphthong	èu	ɛu̯
+U+E0A9	diphthong	ou	ou̯
+U+E0AA	diphthong	òu	ɔu̯
+U+E0AB	diphthong	aü	ay̯
+U+E0AC	diphthong	öü	øy̯
+U+E0AD	diphthong	iu	iu̯
